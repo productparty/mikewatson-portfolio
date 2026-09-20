@@ -75,7 +75,6 @@
     "react-markdown": "^10.1.0",
     "react-resizable-panels": "^2.1.4",
     "recharts": "^2.15.1",
-    "rest-express": "file:",
     "tailwind-merge": "^2.5.4",
     "tailwindcss-animate": "^1.0.7",
     "uuid": "^11.1.0",
