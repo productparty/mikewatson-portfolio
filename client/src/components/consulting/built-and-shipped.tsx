@@ -7,6 +7,24 @@ interface ShippedApp {
 
 const SHIPPED_APPS: ShippedApp[] = [
   {
+    name: "The Oregano Trail",
+    description:
+      "Free retro wagon game for iPhone and iPad in the style of the 1980s computer-lab classic. Lead a party 2,040 miles to Oregon, hunt, ford rivers, and try not to die of dysentery. No ads, plays offline.",
+    platforms: ["iOS"],
+    links: [
+      {
+        label: "App Store",
+        url: "https://apps.apple.com/app/id6788015646",
+        icon: "phone_iphone",
+      },
+      {
+        label: "Website",
+        url: "https://theoreganotrailgame.online/",
+        icon: "language",
+      },
+    ],
+  },
+  {
     name: "Leafed",
     description:
       "Privacy-first book tracking app. No accounts, no tracking, no ads. Scan bookshelves, import from Goodreads, track reading goals. Everything stored on-device.",
