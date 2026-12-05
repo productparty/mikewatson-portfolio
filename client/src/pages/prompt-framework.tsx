@@ -540,7 +540,8 @@ export default function PromptFramework() {
         {/* Footer */}
         <footer className="py-8 border-t border-slate-200 dark:border-slate-800 text-center text-sm text-muted-foreground font-body">
           <p>
-            © {new Date().getFullYear()} Mike Watson. Designed with{" "}
+            © {new Date().getFullYear()} Watson Consulting and Advisory Services
+            LLC. Designed with{" "}
             <span className="text-primary">♥</span> for Product Management.
           </p>
         </footer>

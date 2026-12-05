@@ -55,7 +55,8 @@ export default function Consulting() {
         <footer className="w-full py-12 border-t border-outline-variant/15 bg-background">
           <div className="flex flex-col md:flex-row justify-between items-center px-6 sm:px-8 max-w-7xl mx-auto gap-8">
             <p className="font-label text-[10px] uppercase tracking-widest text-muted-foreground">
-              &copy; {new Date().getFullYear()} Mike Watson. Built with
+              &copy; {new Date().getFullYear()} Watson Consulting and Advisory Services
+              LLC. Built with
               Architectural Precision.
             </p>
             <div className="flex items-center gap-8 sm:gap-12">

@@ -20,8 +20,12 @@ export function StructuredData() {
     "@type": "ProfessionalService",
     name: "Product & Delivery Consulting",
     provider: {
-      "@type": "Person",
-      name: PERSONAL_INFO.name,
+      "@type": "Organization",
+      name: "Watson Consulting and Advisory Services LLC",
+      founder: {
+        "@type": "Person",
+        name: PERSONAL_INFO.name,
+      },
     },
     serviceType: [
       "Product Leadership & Direction",
