@@ -71,7 +71,7 @@ export function MethodologyGrid({ cards }: MethodologyGridProps) {
         {/* Social links row */}
         <div className="mt-12 sm:mt-16 flex flex-wrap items-center justify-center gap-4">
           <a
-            href="https://buymeacoffee.com/Productparty"
+            href="https://buymeacoffee.com/leafed"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary-foreground/10 text-primary-foreground hover:bg-primary-foreground/20 transition-colors font-label text-xs uppercase tracking-widest"
